@@ -1,6 +1,9 @@
 name: Build AI Players mod
 
 on:
+  push:
+    branches:
+      - copilot/build-aiplayers-mod
   workflow_dispatch:
 
 permissions:
